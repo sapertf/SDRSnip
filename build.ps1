@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-only OR LicenseRef-SDRSnip-Commercial
 # Build from local sources and Windows reference assemblies only.
 # Requires 64-bit PowerShell 7 on Windows 11 x64.
 #Requires -Version 7.0

@@ -1,3 +1,9 @@
+// SPDX-License-Identifier: GPL-3.0-only OR LicenseRef-SDRSnip-Commercial
+// SDRSnip - HDR to SDR screenshot and annotation tool
+// Copyright (c) sapertf and the respective rights holders.
+// This program is free software under GNU GPL version 3 only, without
+// warranty of merchantability or fitness for a particular purpose.
+// See LICENSE for the full terms and COMMERCIAL.md for the alternative.
 using System.Collections.Generic;
 using System.Drawing.Drawing2D;
 using System;
@@ -14,7 +20,8 @@ using M = System.Runtime.InteropServices.Marshal;
 [assembly: System.Reflection.AssemblyProduct("SDRSnip")]
 [assembly: System.Reflection.AssemblyDescription("SDRSnip")]
 [assembly: System.Reflection.AssemblyVersion("1.0.0.0")]
-[assembly: System.Reflection.AssemblyFileVersion("1.4.0.0")]
+[assembly: System.Reflection.AssemblyFileVersion("1.4.1.0")]
+[assembly: System.Reflection.AssemblyCopyright("Copyright (c) sapertf and the respective rights holders")]
 unsafe class Snap : Form
 {
     [DllImport("user32.dll", CharSet = CharSet.Unicode, EntryPoint = "PrivateExtractIconsW", ExactSpelling = true)]
