@@ -3,6 +3,7 @@
 </p>
 
 <h1 align="center">SDRSnip</h1>
+<p align="center"><a href="README.en.md">English</a></p>
 
 <p align="center"><strong>螢幕維持 HDR，截圖轉成 SDR。</strong><br>
 為 Windows 11 設計的輕量截圖與標註工具</p>
@@ -12,6 +13,43 @@
   <a href="https://github.com/sapertf/SDRSnip/releases">版本紀錄</a> ·
   <a href="https://github.com/sapertf/SDRSnip/issues">回報問題</a>
 </p>
+
+## 同一頁，三種截圖
+
+在 Chrome 開啟同一個 B 站影片列表，螢幕全程維持 HDR。前兩張只切換 Windows 剪取工具的「HDR 螢幕快照色彩校正器」。三張原圖已對齊裁切，沒有調色。
+
+**① Windows 剪取工具 · 校正開啟**<br>
+網頁的白底變成淺灰，影片封面的暗部也變亮，整體對比降低。
+
+![開啟校正後，白底偏灰的影片列表](comparison/video-on.png)
+
+**② Windows 剪取工具 · 校正關閉**<br>
+注意「最多播放」和「最多收藏」的淺灰底消失了。右側封面的粉色上衣有大片亮部變成純白，底下的日期也更難辨認。
+
+![關閉校正後，排序按鈕底色消失，衣服亮部過曝](comparison/video-off.png)
+
+**③ SDRSnip**<br>
+白色頁面和淺灰按鈕能分開看清楚，粉色上衣的摺痕和日期也保留下來。
+
+![SDRSnip 保留按鈕底色、封面細節與日期文字](comparison/video-sdrsnip.png)
+
+<details>
+<summary>查看實測色值，以及沒有出現過曝的另一組截圖</summary>
+
+| 影片列表取樣位置 | 校正開啟 | 校正關閉 | SDRSnip |
+|---|---|---|---|
+| 頁面背景 | `#DCDCDC` | `#FFFFFF` | `#FFFFFF` |
+| 灰色按鈕底色 | `#D9DADA` | `#FFFFFF` | `#F6F7F8` |
+| 灰色按鈕文字 | `#60656C` | `#868D96` | `#61666D` |
+| 藍色按鈕底色 | `#06ABE8` | `#00EDFF` | `#00AEEC` |
+
+同一台電腦的[自製評論測試頁](comparison/comments.html)使用相同淺灰色。這次關閉校正後，回覆底色仍是 `#F6F7F8`，八格灰階也都和 SDRSnip 相同。過曝沒有在每個頁面出現。
+
+| 校正開啟 | 校正關閉 | SDRSnip |
+|---|---|---|
+| ![校正開啟](comparison/test-on.png) | ![校正關閉](comparison/test-off.png) | ![SDRSnip](comparison/test-sdrsnip.png) |
+
+</details>
 
 ## 為什麼做 SDRSnip？
 
