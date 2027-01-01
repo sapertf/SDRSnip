@@ -66,6 +66,12 @@ With HDR enabled, a screenshot pasted into a chat or document can look different
 
 Settings include light and dark themes, automatic copying after edits, launch at sign-in, default save format and JPEG quality. Export PNG, JPEG, BMP, TIFF or GIF.
 
+## Language and shortcut
+
+Settings defaults to the Windows display language, with English as the fallback. Choose Traditional or Simplified Chinese, English, Japanese, Korean, French, German, Spanish, Portuguese, Italian or Russian.
+
+Choose a modifier combination and a letter, digit or F1–F11 under **Capture shortcut**, then select **Save**. A conflict leaves your previous shortcut active. Select **Reset** and **Save** to restore **Win + Shift + D**.
+
 ## Notes
 
 - Screenshots stay in memory unless you save them. SDRSnip does not upload them. Windows clipboard history and sync settings apply.
@@ -73,4 +79,8 @@ Settings include light and dark themes, automatic copying after edits, launch at
 - To update, exit from the tray and replace the EXE. SHA-256 checksums are available on the release page.
 - For color issues, report the display resolution, scaling, HDR state, SDR brightness and viewing app.
 
-This repository currently distributes the executable and documentation. Source code is not included.
+## Source and licensing
+
+Starting with v1.4.0, review the [source](src/SDRSnip.cs) and [build script](build.ps1) at the matching release tag. Run `./build.ps1` from its root with 64-bit PowerShell 7 on Windows 11 x64. It builds locally, writes `build/SDRSnip.exe` and prints the SHA-256 checksum. Different compiler or reference assembly versions can produce different checksums.
+
+The [SDRSnip Source Available License 1.0](LICENSE) allows inspection, local builds and modification for personal and internal organizational use. External distribution of original or derivative builds requires prior written permission. Commercial terms are negotiated separately. You can share the official download link.
